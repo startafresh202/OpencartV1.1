@@ -7,8 +7,8 @@
 	  <run>
 		  <include name="Master"/>
 		  <!--<include name="Sanity"/>
-		  <!--<include name="Regression"/> -->
-		  <!-- <exclude name="" /> -->
+		  <include name="Regression"/>
+		  <exclude name="" /> -->
 	  </run>
   </groups>
   
